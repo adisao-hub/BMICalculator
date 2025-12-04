@@ -1,0 +1,35 @@
+This repository contains a Body Mass Index (BMI) Calculator implemented in the C programming language as part of an academic programming project. The goal of this project is to build a simple, accurate, and user-friendly tool that calculates a person’s BMI using standard medical formulas and classifies their health category based on widely accepted guidelines.
+
+The BMI Calculator prompts the user to input their height and weight, performs the BMI formula calculation, and displays the result along with the corresponding health classification. The project demonstrates fundamental programming concepts in C such as input handling, arithmetic operations, conditional logic, and modular code organization, making it suitable for early-semester coursework or beginners learning C.
+
+The program follows the standard BMI formula:
+
+BMI = weight (kg) ÷ (height (m))²
+
+Once the BMI is calculated, the program categorizes the result into one of the following widely recognized ranges:
+
+Underweight (BMI < 18.5)
+
+Normal / Healthy Weight (18.5 to 24.9)
+
+Overweight (25 to 29.9)
+
+Obese (Class I–III) (30 and above)
+
+The classification logic also provides additional insights or suggestions, such as recommending lifestyle changes or advising the user to consult a healthcare professional if BMI values fall outside the healthy range.
+
+The repository includes:
+
+src/bmi_calculator.c — complete C source code for BMI calculation
+
+docs/report.md — fully detailed project report containing flowcharts, algorithms, testing tables, and conclusions
+
+docs/screenshots/ — demonstration screenshots of program execution and test results
+
+README.md — usage instructions, compilation steps, and feature overview
+
+.gitignore — helps keep the repository clean by excluding compiled binaries and temporary files
+
+This project showcases essential C programming techniques like formatted I/O, mathematical operations, and basic decision-making structures. It also highlights proper documentation, directory structure, and introductory software-development practices such as using Git and GitHub for version control.
+
+The BMI calculator is intended purely for educational purposes and should not be used for professional medical assessment. It serves as a solid foundation for future enhancements, such as adding age-based interpretation, graphical user interfaces, or expanded health metrics like body fat percentage or BMR.
