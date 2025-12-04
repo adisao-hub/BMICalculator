@@ -1,0 +1,91 @@
+BMI Calculator - Sample Test Inputs
+====================================
+
+This file contains sample inputs to test the BMI Calculator program.
+
+How to use:
+-----------
+Run the program and enter these values when prompted to verify correct functionality.
+
+
+Test Case 1: Underweight
+------------------------
+Weight: 50 kg
+Height choice: 1 (meters)
+Height value: 1.70
+Expected BMI: 17.30
+Expected Category: Underweight
+
+
+Test Case 2: Normal Weight
+--------------------------
+Weight: 70 kg
+Height choice: 1 (meters)
+Height value: 1.75
+Expected BMI: 22.86
+Expected Category: Normal weight
+
+
+Test Case 3: Overweight
+-----------------------
+Weight: 85 kg
+Height choice: 1 (meters)
+Height value: 1.70
+Expected BMI: 29.41
+Expected Category: Overweight
+
+
+Test Case 4: Obese
+------------------
+Weight: 100 kg
+Height choice: 1 (meters)
+Height value: 1.65
+Expected BMI: 36.73
+Expected Category: Obese
+
+
+Test Case 5: Using Centimeters
+------------------------------
+Weight: 65 kg
+Height choice: 2 (centimeters)
+Height value: 160
+Expected BMI: 25.39
+Expected Category: Overweight
+
+
+Test Case 6: Boundary - Normal/Overweight
+-----------------------------------------
+Weight: 74.8 kg
+Height choice: 1 (meters)
+Height value: 1.73
+Expected BMI: 25.00 (approximately)
+Expected Category: Overweight (at boundary)
+
+
+Test Case 7: Error Handling - Negative Weight
+---------------------------------------------
+Weight: -50 kg
+Height choice: 1
+Height value: 1.70
+Expected Result: Error message
+
+
+Test Case 8: Error Handling - Zero Height
+-----------------------------------------
+Weight: 70 kg
+Height choice: 1
+Height value: 0
+Expected Result: Error message
+
+
+BMI Categories Reference:
+-------------------------
+BMI < 18.5        : Underweight
+18.5 <= BMI < 25  : Normal weight
+25 <= BMI < 30    : Overweight
+BMI >= 30         : Obese
+
+
+Formula:
+--------
+BMI = weight (kg) / (height (m))^2
